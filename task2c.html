@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+<body>
+
+    <h2 align="center">Student Registration Form</h2>
+    <p align="center">Please fill in the details to register.</p>
+
+    <form>
+        <table border="1" cellpadding="8" cellspacing="3" align="center">
+
+            <tr>
+                <td>Full Name:</td>
+                <td><input type="text" name="name" placeholder="Enter your name"></td>
+            </tr>
+
+            <tr>
+                <td>Password:</td>
+                <td><input type="password" name="password" placeholder="Enter password"></td>
+            </tr>
+
+            <tr>
+                <td>Age:</td>
+                <td><input type="number" name="age" min="1" max="100"></td>
+            </tr>
+
+            <tr>
+                <td>Date of Birth:</td>
+                <td><input type="date" name="dob"></td>
+            </tr>
+
+            <tr>
+                <td>Gender:</td>
+                <td>
+                    <input type="radio" name="gender" value="Male"> Male
+                    <input type="radio" name="gender" value="Female"> Female
+                    <input type="radio" name="gender" value="Other"> Other
+                </td>
+            </tr>
+
+            <tr>
+                <td>Interests:</td>
+                <td>
+                    <input type="checkbox" name="interest" value="Coding"> Coding
+                    <input type="checkbox" name="interest" value="Sports"> Sports
+                    <input type="checkbox" name="interest" value="Music"> Music
+                    <input type="checkbox" name="interest" value="Reading"> Reading
+                </td>
+            </tr>
+
+            <tr>
+                <td>Course:</td>
+                <td>
+                    <select name="course">
+                        <option value="">Select your course</option>
+                        <option value="CSE">Computer Science Engineering</option>
+                        <option value="AIML">Artificial Intelligence and Machine Learning</option>
+                        <option value="ECE">Electronics and Communication</option>
+                        <option value="EEE">Electrical and Electronics</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Year of Study:</td>
+                <td>
+                    <select name="year">
+                        <option value="">Select year</option>
+                        <option>1st Year</option>
+                        <option>2nd Year</option>
+                        <option>3rd Year</option>
+                        <option>4th Year</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Address:</td>
+                <td>
+                    <textarea name="address" rows="4" cols="25"
+                    placeholder="Enter your address"></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="Register">
+                    <input type="reset" value="Clear">
+                </td>
+            </tr>
+
+        </table>
+    </form>
+
+</body>
+</html>
