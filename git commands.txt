@@ -1,0 +1,178 @@
+ 1  git --version
+    2  git config --global user.name "Shaik"
+    3  git config --global user.email "786shaikthaslim@gmail.com"
+    4  mkdir ai_git_journey
+    5  cd ai_git_journey
+    6  git init
+    7  notepad NOTES.txt
+    8  GIT --VERSION
+    9  git --version
+   10  got config --global user.name "ShaikThaslim"
+   11  git --version
+   12  git config --global user.name "Shaik"
+   13  git config --global user.email "786shaikthaslim@gmail.com"
+   14  mkdir ai_git_journey
+   15  cd ai_git_journey
+   16  git init
+   17  notepad NOTES.txt
+   18  git add NOTES.txt
+   19  git commit -m "Add initial project notes"
+   20  git log
+   21  git status
+   22  git add NOTES.txt
+   23  git commit -m "Update notes with commit explanation"
+   24  notepad greet.py
+   25  git add greet.py
+   26  git commit -m "Add greeting script"
+   27  git diff
+   28  git diff --staged
+   29  git restore NOTES.txt
+   30  git add NOTES.txt
+   31  git restore --staged NOTES.txt
+   32  git status
+   33  git branch
+   34  git branch feature-A
+   35  git checkout feature-A
+   36  notepad featureA_notes.txt
+   37  git add featureA_notes.txt
+   38  git commit -m "Add notes for feature-A experimentation"
+   39  git checkout main
+   40  git checkout master
+   41  git checkout master
+   42  notepad README.txt
+   43  git add README.txt
+   44  git commit -m "Update README in master branch"
+   45  git merge feature-A
+   46  git branch
+   47  git branch -d feature-A
+   48  git branch
+   49  git branch ui-update
+   50  git checkout ui-update
+   51  notepad ui
+   52  git branch
+   53  git --version
+   54  git config --global user.name "Shaik"
+   55  git config --global user.email "shaik.ai@student.com"
+   56  git config --global user.name "Shaik"
+   57  git config --global user.email "786shaikthaslim@gmail.com"
+   58  git branch -d ui-u8pdate
+   59  git branch
+   60  cd ai_git_journey
+   61  git branch
+   62  git branch -d ui-update
+   63  git checkout ui-update
+   64  git checkout master
+   65  git branch -d ui-update
+   66  git branch
+   67  git branch ui-update
+   68  git checkout ui-update
+   69  notepad ui_notes.txt
+   70  git add ui_notes.txt
+   71  git commit -m "Add notes for UI update branch"
+   72  git checkout master
+   73  git add README.txt
+   74  git commit -m "Document stability of main branch"
+   75  git status
+   76  notepad README.txt
+   77  git add README.txt
+   78  git commit -m "Document stability of main branch"
+   79  git merge ui-update
+   80  git status
+   81  git restore --staged ui.txt
+   82  rm ui.txt
+   83  git restore --staged ui.txt
+   84  git branch
+   85  git branch -d ui-update
+   86  git branch
+   87  git branch feature-A
+   88  git checkout feature-A
+   89  notepad featureA_notes.txt
+   90  git add featureA_notes.txt
+   91  git commit -m "Add notes for feature-A experimentation"
+   92  git checkout master
+   93  notepad README.txt
+   94  git add README.txt
+   95  git commit -m "Update README with main branch description"
+   96  git merge feature-A -m "Merge feature-A into master"
+   97  notepad README.txt
+   98  git add README.txt
+   99  git commit -m "Refine collaboration statement in README (main)"
+  100  git checkout feature-A
+  101  notepad README.txt
+  102  git add README.txt
+  103  git commit -m "Update in feature-A branch"
+  104  git checkout master
+  105  git merge feature-A -m "Merge feature-A into master to show the Merge Conflict"
+  106  notepad README.txt
+  107  git add README.txt
+  108  git commit -m "Update in feature-A"
+  109  git status
+  110  git branch -d feature-A
+  111  git branch
+  112  git branch feature-A
+  113  git checkout feature-A
+  114  notepad featureA_notes.txt
+  115  git add featureA_notes.txt
+  116  git commit -m "Add notes for feature-A experimentation"
+  117  git checkout master
+  118  notepad README.txt
+  119  git add README.txt
+  120  git commit -m "Update README with main branch description"
+  121  git merge feature-A -m "Merge feature-A into master."
+  122  notepad README.txt
+  123  git add README.txt
+  124  git commit -m "Refine collaboration statement in README (main)"
+  125  git checkout feature-A
+  126  notepad README.txt
+  127  git add README.txt
+  128  git commit -m "Update collaboration line from feature-A perspective"
+  129  git checkout master
+  130  git merge feature-A -m "Merge."
+  131  notepad README.txt
+  132  git add README.txt
+  133  git commit -m "Resolve merge conflict by combining both perspectives"
+  134  git branch -d feature-A
+  135  git branch experimental-X
+  136  git branch -d experimental-X
+  137  git branch -d experimental-Y
+  138  git branch feature-A
+  139  git branch -d feature-A
+  140  git branch experimental-X
+  141  git checkout -b experimental-X
+  142  git branch -d experimental-X
+  143  git branch -d feature-A
+  144  git branch feature-A
+  145  git branch -d feature-A
+  146  git checkout -b experimental-X
+  147  echo "temp work" > temp.txt
+  148  git add temp.txt
+  149  git commit -m "Unmerged experimental work"
+  150  git checkout master
+  151  git branch -d experimental-X
+  152  git branch -D experimental-X
+  153  git log --oneline --graph --all
+  154  git config --global user.name "Ujwalaaaa"
+  155  git config --global user.email "marriujwala5@gmail.com"
+  156  git config user.name
+  157  git config user.email
+  158  git status
+  159  git init
+  160  git status
+  161  ls -a
+  162  git branch --show-current
+  163  echo "IRCTC Booking Code - Version 1" irctc_app.txt
+  164  cat irctc_app.txt
+  165  echo "IRCTC Booking Code - Version 1"> irctc_app.txt
+  166  cat irctc_app.txt
+  167  git status
+  168  git add irctc_app.txt
+  169  git status
+  170  git commit -m "Sai : Initial Commit"
+  171  git status
+  172  git log
+  173  git log --oneline
+  174  git remote add origin https://github.com/Ujwalaaaa/test.git
+  175  git remote -v
+  176  git push origin master
+  177  git push origin master
+  178  history
